@@ -1,0 +1,15 @@
+{
+  "name": "ai-data-builder-cypress-example",
+  "version": "1.0.0",
+  "description": "Cypress integration example for AI Data Builder",
+  "scripts": {
+    "test": "cypress run",
+    "test:open": "cypress open",
+    "test:headed": "cypress run --headed"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.0",
+    "typescript": "^5.3.0"
+  }
+}
+

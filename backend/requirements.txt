@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+simple-salesforce
+sqlalchemy
+python-dotenv
+requests
+cryptography
+pyjwt
+pydantic-settings
+openai
+google-generativeai
